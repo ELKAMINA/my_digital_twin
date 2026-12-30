@@ -162,3 +162,12 @@ def home():
 @app.get("/profile.json")
 def profile():
     return FileResponse(ROOT / "web" / "profile.json")
+
+
+@app.get("/photo.png")
+def photo():
+    """Portrait facultatif : sans web/photo.png, le front garde son illustration."""
+    path = ROOT / "web" / "photo.png"
+    if not path.exists():
+        raise HTTPException(404)
+    return FileResponse(path)
