@@ -1,0 +1,43 @@
+{
+  "name": "Amina EL KHATTABI",
+  "email": "elkhattabi.amina@hotmail.fr",
+  "suggestions": ["Quel est ton parcours ?", "Que fais-tu chez AXA Climate ?", "Quelles sont tes compétences techniques ?", "Pourquoi être passée de la finance au code ?", "Quels sont tes loisirs ?", "Comment te contacter ?"],
+  "facts": [
+    {"k": "Aujourd’hui", "v": "Ingénieure logiciel chez AXA Climate"},
+    {"k": "Basée à", "v": "Paris"},
+    {"k": "Formation au code", "v": "42, de 2021 à 2023"},
+    {"k": "Langues de travail", "v": "Français, anglais, espagnol, arabe"}
+  ],
+  "main": [
+    {"tone": "lilac", "when": "Depuis mars 2025", "org": "AXA Climate", "role": "Ingénieure logiciel, plateforme Altitude", "text": "Altitude aide les investisseurs en infrastructure et en private equity à évaluer les risques climat et biodiversité.", "points": ["Fonctionnalités de bout en bout : AWS serverless, TypeScript, React et MUI", "Données géospatiales et biodiversité avec PostGIS", "Event sourcing, CQRS et automatisations pour des rapports auditables", "Travail direct avec les équipes produit, science et portefeuille"]},
+    {"tone": "peach", "when": "Octobre 2023 à mars 2025", "org": "Aerospace Digital Standards Services", "role": "Lead Software Engineer", "text": "ADSS modernise la conformité de l’industrie aérospatiale avec des standards numériques.", "points": ["Pilotage du développement de l’application web phare et de la mise en service de Vista", "Architecture microservices et CI/CD automatisée", "Orchestration de données et deux autres applications clientes", "Mentorat de développeurs, rôle d’architecte technique et démos produit"]}
+  ],
+  "before": [
+    {"when": "2021 à 2023", "org": "42", "role": "Formation Software Engineer"},
+    {"when": "2016 à 2020", "org": "mc2i", "role": "Consultante senior, finance"},
+    {"when": "2015 à 2016", "org": "IBM", "role": "Consultante, banque de détail"},
+    {"when": "2014 à 2015", "org": "BNP Paribas", "role": "Analyste financière"},
+    {"when": "2011 à 2014", "org": "Bonpoint, Withings, Darty", "role": "Premières expériences en finance et en vente"}
+  ],
+  "hobbies": ["Padel", "Tennis", "Musculation", "Toutes les cuisines du monde"],
+  "skills": [
+    {"cat": "Agents IA", "tone": "lilac", "items": [
+      {"name": "Appel d’outils", "alias": ["function calling", "tool calling", "agents IA", "agent IA"], "use": "Le modèle choisit seul quand noter un contact ou signaler une question sans réponse.", "where": "Ce site"},
+      {"name": "Python", "use": "Boucle d’agent, outils et lecture du PDF LinkedIn, sans framework d’agents.", "where": "Ce site"},
+      {"name": "API OpenAI", "alias": ["OpenAI", "LLM"], "use": "Un modèle guidé par un prompt système construit à partir de mon profil.", "where": "Ce site"}]},
+    {"cat": "Produit web", "tone": "peach", "items": [
+      {"name": "TypeScript", "use": "Fonctionnalités backend et frontend de la plateforme Altitude.", "where": "AXA Climate"},
+      {"name": "React", "alias": ["React.js", "ReactJS"], "use": "Interfaces destinées aux équipes d’investissement.", "where": "AXA Climate"},
+      {"name": "MUI", "alias": ["Material UI"], "use": "Bibliothèque de composants des interfaces d’Altitude.", "where": "AXA Climate"}]},
+    {"cat": "Cloud", "tone": "sage", "items": [
+      {"name": "AWS Lambda", "alias": ["AWS", "serverless", "Lambda"], "use": "Backend serverless de la plateforme Altitude.", "where": "AXA Climate"},
+      {"name": "AWS CDK", "alias": ["CDK"], "use": "Fait partie de mes compétences principales sur LinkedIn.", "where": "Profil LinkedIn"},
+      {"name": "Terraform", "use": "Fait partie de mes compétences principales sur LinkedIn.", "where": "Profil LinkedIn"},
+      {"name": "CI/CD", "use": "Déploiements automatisés d’une architecture microservices.", "where": "ADSS"}]},
+    {"cat": "Architecture et données", "tone": "gold", "items": [
+      {"name": "Event sourcing", "use": "Chaque changement est conservé, pour des rapports fiables et auditables.", "where": "AXA Climate"},
+      {"name": "CQRS", "use": "Associé à l’event sourcing sur la plateforme Altitude.", "where": "AXA Climate"},
+      {"name": "Microservices", "alias": ["microservice"], "use": "Conception de l’architecture en tant qu’architecte technique.", "where": "ADSS"},
+      {"name": "PostGIS", "use": "Données géospatiales, scénarios climatiques et données d’espèces.", "where": "AXA Climate"}]}
+  ]
+}
